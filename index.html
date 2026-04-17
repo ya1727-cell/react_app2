@@ -5,6 +5,17 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>app2</title>
+    <script>
+      (function() {
+        const repo = '/react_app2/';
+        const redirect= new URLSearchParams(window.location.search).get('redirect');
+        if (redirect) {
+          window.location.replacestate(null, '','/react_app2/' + redirect);
+        }
+
+
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
